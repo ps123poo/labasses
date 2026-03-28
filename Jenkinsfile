@@ -1,16 +1,12 @@
 pipeline {
-    agent any
+    agent {
+        label 'master'
+    }
 
     stages {
-        stage('Step 1') {
+        stage('Test') {
             steps {
-                echo 'Hello from Jenkins Pipeline!'
-            }
-        }
-
-        stage('Step 2') {
-            steps {
-                echo 'Build Successful!'
+                echo 'Now it will run!'
             }
         }
     }
